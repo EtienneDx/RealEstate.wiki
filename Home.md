@@ -62,7 +62,7 @@ The sign will get destroyed as soon as someone accepts the contract.
 
 #### Next version
 
-For now, the only way to break a lease contract is to be out of money, and you can't break a rent contract. Soon, a function will be introduced to do such thing.
+For now, the only way to break a lease contract is to be out of money, and you can't break a rent contract. Soon, a command will be introduced to do such thing.
 
 The renting feature is also going to evolve, to include an optionnal fixed amount of payments, so the contract could be 5x a week, paying for it week after week. This more contractual approach would limit the number of times a player can rent a claim, and introduce a new use for the exit contract command (still to come).
 
