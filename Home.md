@@ -58,15 +58,16 @@ This indicates a lease consisting of 3 payments of 10 dollars, each separated by
 Again, sneak-right click for informations and right click to accept the lease contract.
 The sign will get destroyed as soon as someone accepts the contract.
 
-## Evolution
+## Changelog 0.1.2
 
-#### Next version
+- You can now exit contracts using the /re exitoffer command.
+- You can now rent a given claim for a specified amount of times.
+- Offline players can receive mails informing them about their claim transactions (on sell, rent lease, etc...)
 
-For now, the only way to break a lease contract is to be out of money, and you can't break a rent contract. Soon, a command will be introduced to do such thing.
+## Next: Re work this page
+Include a config description, commands details, permissions list, ...
 
-The renting feature is also going to evolve, to include an optionnal fixed amount of payments, so the contract could be 5x a week, paying for it week after week. This more contractual approach would limit the number of times a player can rent a claim, and introduce a new use for the exit contract command (still to come).
-
-#### Maybe someday
+## Eventual future updates
 
 - A command to propose to buy/rent/lease a claim to another player
 - A command to list all sales/rents/leases
