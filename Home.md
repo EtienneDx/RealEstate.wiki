@@ -58,11 +58,19 @@ This indicates a lease consisting of 3 payments of 10 dollars, each separated by
 Again, sneak-right click for informations and right click to accept the lease contract.
 The sign will get destroyed as soon as someone accepts the contract.
 
+## Config description
+A full config description is available at [this page](https://github.com/EtienneDx/RealEstate/wiki/Config)
+
 ## Changelog 0.1.2
 
 - You can now exit contracts using the /re exitoffer command.
 - You can now rent a given claim for a specified amount of times.
 - Offline players can receive mails informing them about their claim transactions (on sell, rent lease, etc...)
+
+## Changelog 0.2.0
+
+- Fixed error linked to non hand-related interactions (pressure plates for example)
+- Added possibility to display the prices on the signs with a currency symbol instead of the full currency name.
 
 ## Next: Re work this page
 Include a config description, commands details, permissions list, ...
